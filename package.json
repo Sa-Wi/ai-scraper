@@ -1,0 +1,22 @@
+{
+  "name": "ai-scraper",
+  "version": "1.0.0",
+  "description": "Proyek ini adalah sistem AI Agent otomatis yang dirancang untuk membantu promosi rental mobil dengan cara membagikan konten hotel menarik di Bali.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cd agent && npm start",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:all": "npx -y concurrently \"cd agent && npm start\" \"cd frontend && npm run dev\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/genai": "^1.49.0"
+  }
+}

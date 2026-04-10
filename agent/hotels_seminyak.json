@@ -1,0 +1,341 @@
+{
+  "hotels": [
+    {
+      "name": "The Seminyak Beach Resort & Spa",
+      "price": "$184",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "Uma Sapna Villa",
+      "price": "$122",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "The Oberoi Beach Resort - Bali",
+      "price": "$279",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "The Legian Seminyak, Bali",
+      "price": "$408",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "Blu-Zea Resort by Double-Six",
+      "price": "$85",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "The Elysian Boutique Villa Hotel",
+      "price": "$140",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "The Samaya Seminyak Bali",
+      "price": "$333",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "Villa Seminyak Estate & Spa",
+      "price": "$37",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "Cross Paasha Bali Seminyak",
+      "price": "$75",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "Double-Six Luxury Hotel Seminyak",
+      "price": "$179",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "The Haven Bali Seminyak",
+      "price": "$39",
+      "facilities": [],
+      "location": "Seminyak, Kuta District, Bali"
+    },
+    {
+      "name": "The Legian Seminyak, Bali",
+      "price": "$486",
+      "facilities": [
+        "On the beach",
+        "Ocean-view dining",
+        "Full-service spa",
+        "3 outdoor pools",
+        "Concierge services",
+        "Boutique feel"
+      ],
+      "location": "Laksmana"
+    },
+    {
+      "name": "The Samaya Seminyak",
+      "price": "$417",
+      "facilities": [
+        "On the beach",
+        "2 restaurants",
+        "Full-service spa",
+        "Private plunge pool",
+        "Concierge services",
+        "Boutique feel"
+      ],
+      "location": "Laksmana"
+    },
+    {
+      "name": "W Bali - Seminyak",
+      "price": "$351",
+      "facilities": [
+        "On the beach",
+        "Beachfront dining",
+        "Full-service spa",
+        "Outdoor pool",
+        "Concierge services"
+      ],
+      "location": "Petitenget"
+    },
+    {
+      "name": "The Akasha Seminyak Bali Luxury Villas",
+      "price": "$342",
+      "facilities": [
+        "Near the beach",
+        "Full-service spa",
+        "Outdoor pool",
+        "Concierge services",
+        "Boutique feel"
+      ],
+      "location": "Batubelig"
+    },
+    {
+      "name": "Peppers Seminyak",
+      "price": "$310",
+      "facilities": [
+        "Near the beach",
+        "24-hour gym",
+        "Outdoor pool",
+        "Boutique feel"
+      ],
+      "location": "Petitenget"
+    },
+    {
+      "name": "The Oberoi Beach Resort, Bali",
+      "price": "$343",
+      "facilities": [
+        "On the beach",
+        "Ocean-view dining",
+        "Full-service spa",
+        "Poolside bar",
+        "Concierge services",
+        "Boutique feel"
+      ],
+      "location": "Laksmana"
+    },
+    {
+      "name": "Double-Six Luxury Hotel",
+      "price": "$278",
+      "facilities": [
+        "On the beach",
+        "Beachfront dining",
+        "Full-service spa",
+        "Poolside bar",
+        "Concierge services"
+      ],
+      "location": "Double Six"
+    },
+    {
+      "name": "The Elysian Boutique Villa Hotel",
+      "price": "$170",
+      "facilities": [
+        "Near the beach",
+        "Poolside dining",
+        "Full-service spa",
+        "Outdoor pool",
+        "Concierge services",
+        "Boutique feel"
+      ],
+      "location": "Laksmana"
+    },
+    {
+      "name": "Hotel Indigo Bali Seminyak Beach by IHG",
+      "price": "$179",
+      "facilities": [
+        "Direct access to the beach",
+        "Beachfront dining",
+        "Full-service spa",
+        "Poolside bar",
+        "Concierge services"
+      ],
+      "location": "Dyanapura"
+    },
+    {
+      "name": "Alila Seminyak",
+      "price": "$398 AUD",
+      "facilities": [
+        "Luxury beachside accommodation",
+        "Infinity pool",
+        "Restaurant"
+      ],
+      "location": "Seminyak Beach"
+    },
+    {
+      "name": "Peppers Seminyak",
+      "price": "$524 AUD",
+      "facilities": [
+        "Private villas",
+        "Community resort facilities",
+        "Restaurant",
+        "Gym",
+        "Spa",
+        "Outdoor pool"
+      ],
+      "location": "Seminyak"
+    },
+    {
+      "name": "W Hotel",
+      "price": "$605 AUD",
+      "facilities": [
+        "Large pool area",
+        "Bars",
+        "Restaurants",
+        "Uniquely designed rooms"
+      ],
+      "location": "Seminyak"
+    },
+    {
+      "name": "The Legian Seminyak",
+      "price": "$817 AUD",
+      "facilities": [
+        "Infinity pool",
+        "Luxurious suites",
+        "Beachfront location"
+      ],
+      "location": "Seminyak"
+    },
+    {
+      "name": "The Samaya",
+      "price": "$630 AUD",
+      "facilities": [
+        "Private pool villas",
+        "Beachfront",
+        "Restaurant"
+      ],
+      "location": "Seminyak Beach"
+    },
+    {
+      "name": "The Seminyak Beach Resort & Spa",
+      "price": "$368 AUD",
+      "facilities": [
+        "Infinity pool",
+        "Beachfront dining",
+        "Spacious rooms"
+      ],
+      "location": "Seminyak"
+    },
+    {
+      "name": "The Oberoi Beach Resort",
+      "price": "$489 AUD",
+      "facilities": [
+        "Outdoor pool",
+        "Tropical gardens",
+        "Private villas"
+      ],
+      "location": "Seminyak Beach"
+    },
+    {
+      "name": "Hotel Indigo Bali",
+      "price": "from $283 AUD",
+      "facilities": [
+        "Private balcony",
+        "Secret garden pool"
+      ],
+      "location": "Seminyak Beach"
+    },
+    {
+      "name": "Courtyard By Marriott Bali",
+      "price": "from $198 AUD",
+      "facilities": [
+        "Inviting pool area",
+        "Walking distance to beach"
+      ],
+      "location": "Seminyak"
+    },
+    {
+      "name": "U Paasha",
+      "price": "from $159 AUD",
+      "facilities": [
+        "Rooftop pool",
+        "24-hour check-in/check-out"
+      ],
+      "location": "Seminyak"
+    },
+    {
+      "name": "Montigo Resorts Seminyak",
+      "price": "from $165 AUD",
+      "facilities": [
+        "Convenient location",
+        "Well-designed hotel"
+      ],
+      "location": "Seminyak"
+    },
+    {
+      "name": "The Akasha Boutique Hotel",
+      "price": "from $99 AUD",
+      "facilities": [
+        "Sun terrace",
+        "Swimming pool"
+      ],
+      "location": "Batu Belig"
+    },
+    {
+      "name": "Grandmas Plus Hotel Seminyak",
+      "price": "from $47 AUD",
+      "facilities": [
+        "Clean rooms",
+        "Convenient location"
+      ],
+      "location": "Seminyak"
+    },
+    {
+      "name": "Desa Potato Head Bali",
+      "price": "$215.70",
+      "facilities": [
+        "Smith Extra: A take-home zero-waste kit to continue your eco-warrioring"
+      ],
+      "location": "Bali, Indonesia"
+    },
+    {
+      "name": "The Oberoi Beach Resort, Bali",
+      "price": "$403.23",
+      "facilities": [
+        "Smith Extra: A bottle of sparkling wine"
+      ],
+      "location": "Bali, Indonesia"
+    },
+    {
+      "name": "The Legian Seminyak, Bali",
+      "price": "$521.10",
+      "facilities": [
+        "Smith Extra: A bottle of aromatic massage oil from the spa"
+      ],
+      "location": "Bali, Indonesia"
+    },
+    {
+      "name": "Alila Seminyak",
+      "price": "Best-price guarantee",
+      "facilities": [
+        "Smith Extra: One cocktail each a stay (for up to two guests)"
+      ],
+      "location": "Bali, Indonesia"
+    }
+  ]
+}
